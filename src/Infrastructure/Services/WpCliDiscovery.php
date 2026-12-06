@@ -308,7 +308,7 @@ final class WpCliDiscovery implements DiscoveryInterface
             }
 
             // After short description, collect long description
-            if ($description['short'] !== '' && $description['short'] !== '0') {
+            if ($description['short'] !== '') {
                 $inLongDesc = true;
                 if ($line !== '' && $line !== '0' || $longDescLines !== []) {
                     $longDescLines[] = $line;
